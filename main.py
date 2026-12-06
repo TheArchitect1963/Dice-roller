@@ -270,7 +270,7 @@ async def bestiario(interaction: discord.Interaction, nome: str):
     embed = discord.Embed(
         title=mob["nome"],
         url=mob["url"],
-        description="Mob encontrado por Era",
+        description="Mob encontrado em LOCAL",
         color=mob["cor"]
     )
     embed.set_thumbnail(url=mob["thumbnail"])
