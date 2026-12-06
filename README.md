@@ -1,2 +1,3 @@
-# Dice-roller
-Um modelo para bot rodando singularmente ao seu servidor, fornecendo mecanismos como rolagem de dados padrão, armazém de bebidas em tavernas para imersão, bestiário para criaturas.
+Leia as instruções para utilizar o projeto:
+
+  Tendo já uma aplicação no discord developer portal, precisará do token lá encontrado para fazer o bot funcional, assim como o ID do servidor a ser utilizado com o bot. Lembre-se de que tanto self-host como uma plataforma diversa para hospedagem seguem com estes requisitos, portanto atente-se para não encontrar problemas já durante o início. Caso não tenha python instalado na máquina, atente-se também a isto antes de rodar main.py
